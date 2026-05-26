@@ -19,7 +19,7 @@ class FirebaseAuthRepository(
     ): AuthUser {
         try {
 
-            throw NotImplementedError("Aguardando implementação do Firebase")
+            throw NotImplementedError()
         } catch (e: Exception) {
             throw Exception()
         }
@@ -31,7 +31,7 @@ class FirebaseAuthRepository(
     ): AuthUser {
         try {
 
-            throw NotImplementedError("Aguardando implementação do Firebase")
+            throw NotImplementedError()
         } catch (e: Exception) {
             throw Exception()
         }
